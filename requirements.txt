@@ -1,0 +1,7 @@
+# Exact versions: models/hit_model.joblib was saved with them (Python 3.14).
+streamlit==1.69.0
+pandas==3.1.1
+numpy==2.5.5
+altair==6.4.0
+joblib==1.6.0
+scikit-learn==1.9.1

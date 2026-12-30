@@ -1,0 +1,985 @@
+{
+  "hit_popularity": 70,
+  "model_cutoff": 50,
+  "cleaning": {
+    "steps": [
+      {
+        "step": "הקובץ המקורי",
+        "removed": 0,
+        "left": 114000
+      },
+      {
+        "step": "מורידים שורה ריקה",
+        "removed": 1,
+        "left": 113999
+      },
+      {
+        "step": "מורידים כפילויות: שורה אחת לכל מזהה שיר",
+        "removed": 24259,
+        "left": 89740
+      },
+      {
+        "step": "מורידים פופולריות 0: לא נמדדה",
+        "removed": 9447,
+        "left": 80293
+      }
+    ],
+    "songs": 80293,
+    "hits": 3126,
+    "hit_percent": 3.9,
+    "example_row": {
+      "track_name": "Comedy",
+      "artists": "Gen Hoshino",
+      "track_genre": "acoustic",
+      "popularity": 73,
+      "hit": true
+    }
+  },
+  "split": {
+    "train": 64238,
+    "test": 16055,
+    "test_hits": 620
+  },
+  "signal": {
+    "train_percent": 3.9,
+    "genres": {
+      "dance": {
+        "songs": 406,
+        "hits": 197,
+        "percent": 48.52
+      },
+      "rock": {
+        "songs": 133,
+        "hits": 59,
+        "percent": 44.36
+      },
+      "latino": {
+        "songs": 283,
+        "hits": 113,
+        "percent": 39.93
+      },
+      "pop": {
+        "songs": 224,
+        "hits": 81,
+        "percent": 36.16
+      },
+      "electro": {
+        "songs": 296,
+        "hits": 102,
+        "percent": 34.46
+      },
+      "indie-pop": {
+        "songs": 346,
+        "hits": 107,
+        "percent": 30.92
+      },
+      "house": {
+        "songs": 95,
+        "hits": 28,
+        "percent": 29.47
+      },
+      "alternative": {
+        "songs": 167,
+        "hits": 48,
+        "percent": 28.74
+      },
+      "alt-rock": {
+        "songs": 511,
+        "hits": 133,
+        "percent": 26.03
+      },
+      "soul": {
+        "songs": 170,
+        "hits": 43,
+        "percent": 25.29
+      },
+      "reggaeton": {
+        "songs": 46,
+        "hits": 11,
+        "percent": 23.91
+      },
+      "edm": {
+        "songs": 404,
+        "hits": 96,
+        "percent": 23.76
+      },
+      "metal": {
+        "songs": 184,
+        "hits": 43,
+        "percent": 23.37
+      },
+      "k-pop": {
+        "songs": 702,
+        "hits": 164,
+        "percent": 23.36
+      },
+      "country": {
+        "songs": 312,
+        "hits": 67,
+        "percent": 21.47
+      },
+      "indie": {
+        "songs": 73,
+        "hits": 14,
+        "percent": 19.18
+      },
+      "hip-hop": {
+        "songs": 515,
+        "hits": 92,
+        "percent": 17.86
+      },
+      "latin": {
+        "songs": 252,
+        "hits": 44,
+        "percent": 17.46
+      },
+      "reggae": {
+        "songs": 133,
+        "hits": 22,
+        "percent": 16.54
+      },
+      "hard-rock": {
+        "songs": 539,
+        "hits": 88,
+        "percent": 16.33
+      },
+      "singer-songwriter": {
+        "songs": 368,
+        "hits": 47,
+        "percent": 12.77
+      },
+      "blues": {
+        "songs": 466,
+        "hits": 51,
+        "percent": 10.94
+      },
+      "punk": {
+        "songs": 170,
+        "hits": 15,
+        "percent": 8.82
+      },
+      "folk": {
+        "songs": 578,
+        "hits": 50,
+        "percent": 8.65
+      },
+      "funk": {
+        "songs": 454,
+        "hits": 39,
+        "percent": 8.59
+      },
+      "british": {
+        "songs": 635,
+        "hits": 54,
+        "percent": 8.5
+      },
+      "emo": {
+        "songs": 696,
+        "hits": 59,
+        "percent": 8.48
+      },
+      "disco": {
+        "songs": 602,
+        "hits": 51,
+        "percent": 8.47
+      },
+      "piano": {
+        "songs": 582,
+        "hits": 42,
+        "percent": 7.22
+      },
+      "pop-film": {
+        "songs": 655,
+        "hits": 42,
+        "percent": 6.41
+      },
+      "punk-rock": {
+        "songs": 497,
+        "hits": 30,
+        "percent": 6.04
+      },
+      "chill": {
+        "songs": 749,
+        "hits": 41,
+        "percent": 5.47
+      },
+      "r-n-b": {
+        "songs": 340,
+        "hits": 18,
+        "percent": 5.29
+      },
+      "jazz": {
+        "songs": 97,
+        "hits": 5,
+        "percent": 5.15
+      },
+      "grunge": {
+        "songs": 672,
+        "hits": 34,
+        "percent": 5.06
+      },
+      "j-pop": {
+        "songs": 478,
+        "hits": 23,
+        "percent": 4.81
+      },
+      "hardcore": {
+        "songs": 559,
+        "hits": 25,
+        "percent": 4.47
+      },
+      "french": {
+        "songs": 676,
+        "hits": 28,
+        "percent": 4.14
+      },
+      "spanish": {
+        "songs": 696,
+        "hits": 27,
+        "percent": 3.88
+      },
+      "indian": {
+        "songs": 581,
+        "hits": 20,
+        "percent": 3.44
+      },
+      "psych-rock": {
+        "songs": 443,
+        "hits": 15,
+        "percent": 3.39
+      },
+      "swedish": {
+        "songs": 511,
+        "hits": 17,
+        "percent": 3.33
+      },
+      "german": {
+        "songs": 455,
+        "hits": 14,
+        "percent": 3.08
+      },
+      "garage": {
+        "songs": 708,
+        "hits": 21,
+        "percent": 2.97
+      },
+      "synth-pop": {
+        "songs": 627,
+        "hits": 17,
+        "percent": 2.71
+      },
+      "anime": {
+        "songs": 797,
+        "hits": 20,
+        "percent": 2.51
+      },
+      "ambient": {
+        "songs": 727,
+        "hits": 16,
+        "percent": 2.2
+      },
+      "sad": {
+        "songs": 446,
+        "hits": 9,
+        "percent": 2.02
+      },
+      "acoustic": {
+        "songs": 767,
+        "hits": 15,
+        "percent": 1.96
+      },
+      "dancehall": {
+        "songs": 659,
+        "hits": 12,
+        "percent": 1.82
+      },
+      "show-tunes": {
+        "songs": 688,
+        "hits": 10,
+        "percent": 1.45
+      },
+      "power-pop": {
+        "songs": 693,
+        "hits": 10,
+        "percent": 1.44
+      },
+      "progressive-house": {
+        "songs": 549,
+        "hits": 7,
+        "percent": 1.28
+      },
+      "sleep": {
+        "songs": 668,
+        "hits": 8,
+        "percent": 1.2
+      },
+      "deep-house": {
+        "songs": 710,
+        "hits": 8,
+        "percent": 1.13
+      },
+      "industrial": {
+        "songs": 665,
+        "hits": 7,
+        "percent": 1.05
+      },
+      "classical": {
+        "songs": 421,
+        "hits": 4,
+        "percent": 0.95
+      },
+      "groove": {
+        "songs": 481,
+        "hits": 4,
+        "percent": 0.83
+      },
+      "salsa": {
+        "songs": 721,
+        "hits": 5,
+        "percent": 0.69
+      },
+      "party": {
+        "songs": 521,
+        "hits": 3,
+        "percent": 0.58
+      },
+      "j-dance": {
+        "songs": 630,
+        "hits": 3,
+        "percent": 0.48
+      },
+      "rock-n-roll": {
+        "songs": 640,
+        "hits": 3,
+        "percent": 0.47
+      },
+      "turkish": {
+        "songs": 678,
+        "hits": 3,
+        "percent": 0.44
+      },
+      "afrobeat": {
+        "songs": 774,
+        "hits": 3,
+        "percent": 0.39
+      },
+      "metalcore": {
+        "songs": 566,
+        "hits": 2,
+        "percent": 0.35
+      },
+      "ska": {
+        "songs": 613,
+        "hits": 2,
+        "percent": 0.33
+      },
+      "electronic": {
+        "songs": 660,
+        "hits": 2,
+        "percent": 0.3
+      },
+      "dub": {
+        "songs": 681,
+        "hits": 2,
+        "percent": 0.29
+      },
+      "j-rock": {
+        "songs": 367,
+        "hits": 1,
+        "percent": 0.27
+      },
+      "disney": {
+        "songs": 789,
+        "hits": 2,
+        "percent": 0.25
+      },
+      "rockabilly": {
+        "songs": 455,
+        "hits": 1,
+        "percent": 0.22
+      },
+      "world-music": {
+        "songs": 730,
+        "hits": 1,
+        "percent": 0.14
+      },
+      "brazil": {
+        "songs": 726,
+        "hits": 1,
+        "percent": 0.14
+      },
+      "children": {
+        "songs": 705,
+        "hits": 1,
+        "percent": 0.14
+      },
+      "hardstyle": {
+        "songs": 701,
+        "hits": 1,
+        "percent": 0.14
+      },
+      "cantopop": {
+        "songs": 791,
+        "hits": 1,
+        "percent": 0.13
+      },
+      "chicago-house": {
+        "songs": 768,
+        "hits": 1,
+        "percent": 0.13
+      },
+      "club": {
+        "songs": 801,
+        "hits": 1,
+        "percent": 0.12
+      },
+      "grindcore": {
+        "songs": 817,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "j-idol": {
+        "songs": 807,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "study": {
+        "songs": 806,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "breakbeat": {
+        "songs": 804,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "tango": {
+        "songs": 800,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "bluegrass": {
+        "songs": 799,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "heavy-metal": {
+        "songs": 799,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "black-metal": {
+        "songs": 797,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "forro": {
+        "songs": 784,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "malay": {
+        "songs": 784,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "comedy": {
+        "songs": 781,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "idm": {
+        "songs": 777,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "new-age": {
+        "songs": 772,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "detroit-techno": {
+        "songs": 771,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "honky-tonk": {
+        "songs": 768,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "happy": {
+        "songs": 762,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "kids": {
+        "songs": 759,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "drum-and-bass": {
+        "songs": 752,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "goth": {
+        "songs": 721,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "death-metal": {
+        "songs": 710,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "minimal-techno": {
+        "songs": 701,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "guitar": {
+        "songs": 694,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "trip-hop": {
+        "songs": 690,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "mandopop": {
+        "songs": 683,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "sertanejo": {
+        "songs": 656,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "pagode": {
+        "songs": 655,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "mpb": {
+        "songs": 635,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "opera": {
+        "songs": 618,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "trance": {
+        "songs": 544,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "gospel": {
+        "songs": 533,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "samba": {
+        "songs": 501,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "techno": {
+        "songs": 332,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "romance": {
+        "songs": 284,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "iranian": {
+        "songs": 260,
+        "hits": 0,
+        "percent": 0.0
+      },
+      "dubstep": {
+        "songs": 208,
+        "hits": 0,
+        "percent": 0.0
+      }
+    },
+    "danceability": {
+      "hardest": 2.0,
+      "hard": 3.2,
+      "middle": 4.1,
+      "easy": 4.6,
+      "easiest": 5.6
+    },
+    "artist": {
+      "yes": 18.97,
+      "no": 1.14
+    }
+  },
+  "comparison": {
+    "rows": [
+      {
+        "name": "תמיד «לא להיט» (baseline)",
+        "caught": 0,
+        "misses": 620,
+        "false_alarms": 0,
+        "right": 15435
+      },
+      {
+        "name": "כלל פשוט: לאמן כבר היה להיט",
+        "caught": 465,
+        "misses": 155,
+        "false_alarms": 2098,
+        "right": 13802
+      },
+      {
+        "name": "logistic regression",
+        "caught": 539,
+        "misses": 81,
+        "false_alarms": 2546,
+        "right": 13428
+      },
+      {
+        "name": "עץ החלטה",
+        "caught": 473,
+        "misses": 147,
+        "false_alarms": 2054,
+        "right": 13854
+      },
+      {
+        "name": "Random Forest",
+        "caught": 483,
+        "misses": 137,
+        "false_alarms": 1567,
+        "right": 14351
+      }
+    ],
+    "chosen": "Random Forest",
+    "reason": [
+      "החלטנו: לחברה שמפחדת לפספס, הטעות היקרה היא פספוס. הגבול: לא יותר התראות שווא מהכלל הפשוט (2,098).",
+      "המודל logistic regression פספס פחות, רק 81, אבל עבר את הגבול: 2,546 התראות שווא.",
+      "מבין המודלים שבתוך הגבול, Random Forest פספס הכי מעט: 137."
+    ]
+  },
+  "sample": [
+    {
+      "track_name": "My Demons",
+      "artists": "STARSET",
+      "genre": "rock",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "Rasputin",
+      "artists": "Majestic;Boney M.",
+      "genre": "dance",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "Viaje",
+      "artists": "Farruko",
+      "genre": "latin",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "Hey Jude - Remastered 2015",
+      "artists": "The Beatles",
+      "genre": "british",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "Separate Ways (Worlds Apart)",
+      "artists": "Journey",
+      "genre": "hard-rock",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "Black Summer",
+      "artists": "Red Hot Chili Peppers",
+      "genre": "funk",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "Lay All Your Love On Me",
+      "artists": "ABBA",
+      "genre": "swedish",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "Welcome to the Black Parade",
+      "artists": "My Chemical Romance",
+      "genre": "emo",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "Next to You",
+      "artists": "John Vincent III",
+      "genre": "folk",
+      "was_hit": true,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "L-O-V-E",
+      "artists": "Nat King Cole",
+      "genre": "jazz",
+      "was_hit": true,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "Waves - Robin Schulz Radio Edit",
+      "artists": "Mr. Probz;Robin Schulz",
+      "genre": "house",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "Taki Taki (with Selena Gomez, Ozuna & Cardi B)",
+      "artists": "DJ Snake;Selena Gomez;Ozuna;Cardi B",
+      "genre": "dance",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "We're Not Gonna Take It",
+      "artists": "Twisted Sister",
+      "genre": "hard-rock",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "Agar Tum Saath Ho (From \"Tamasha\")",
+      "artists": "Alka Yagnik;Arijit Singh",
+      "genre": "k-pop",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "QUE PRETENDES",
+      "artists": "J Balvin;Bad Bunny",
+      "genre": "latino",
+      "was_hit": true,
+      "said_hit": true,
+      "artist_had_hit": true
+    },
+    {
+      "track_name": "Malle DNA",
+      "artists": "Rick Arena",
+      "genre": "disco",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "And Died Again - Edit",
+      "artists": "Nosferatu",
+      "genre": "happy",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "Summertime Madness",
+      "artists": "Matt Large",
+      "genre": "study",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "... (For A Film)",
+      "artists": "Crows in the Rain",
+      "genre": "iranian",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "BREAKSH!T",
+      "artists": "Eliminate",
+      "genre": "dubstep",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "Chenthengin",
+      "artists": "Najim Arshad",
+      "genre": "malay",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "Meu Eu em Você - Ao Vivo",
+      "artists": "Victor & Leo",
+      "genre": "sertanejo",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "Robocop Is a Halfbreed Sellout",
+      "artists": "Teenage Bottlerocket",
+      "genre": "power-pop",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "My Time Warner Cable Newspaper Ad",
+      "artists": "Eugene Mirman",
+      "genre": "comedy",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "Que Chulada De Mujer",
+      "artists": "Huichol Musical",
+      "genre": "latino",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "Psychosis",
+      "artists": "JEANIE",
+      "genre": "dubstep",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "Toutes Les Nuits - Radio Edit",
+      "artists": "Colonel Reyel",
+      "genre": "french",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "Si Las Flores Pudieran Hablar",
+      "artists": "Nelson Ned",
+      "genre": "rock-n-roll",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "White Wedding",
+      "artists": "Doro",
+      "genre": "heavy-metal",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    },
+    {
+      "track_name": "As Dores do Silêncio",
+      "artists": "Rosa de Saron",
+      "genre": "brazil",
+      "was_hit": false,
+      "said_hit": false,
+      "artist_had_hit": false
+    }
+  ],
+  "errors": {
+    "caught": {
+      "songs": 483,
+      "artist_had_hit": 445,
+      "artist_percent": 92,
+      "genre_percent": 23.4
+    },
+    "missed": {
+      "songs": 137,
+      "artist_had_hit": 20,
+      "artist_percent": 15,
+      "genre_percent": 6.0
+    },
+    "false_alarms": {
+      "songs": 1567,
+      "artist_had_hit": 1417,
+      "artist_percent": 90,
+      "genre_percent": 8.7,
+      "almost_hits": 624
+    },
+    "right_no": {
+      "songs": 13868,
+      "artist_had_hit": 681,
+      "artist_percent": 5,
+      "genre_percent": 0.1
+    }
+  },
+  "team_rules": [
+    {
+      "user": "חברת תקליטים שמפחדת לפספס את הלהיט הבא",
+      "cutoff": 40,
+      "promoted": 2532,
+      "missed": 108,
+      "for_nothing": 2020
+    },
+    {
+      "user": "חברה שמשלמת על קידום של כל שיר שסומן",
+      "cutoff": 70,
+      "promoted": 1088,
+      "missed": 270,
+      "for_nothing": 738
+    }
+  ],
+  "percent_2_to_5_minutes": 78,
+  "inputs": [
+    "danceability",
+    "energy",
+    "loudness",
+    "speechiness",
+    "acousticness",
+    "instrumentalness",
+    "liveness",
+    "valence",
+    "tempo",
+    "duration_ms",
+    "track_genre",
+    "key",
+    "time_signature",
+    "mode",
+    "explicit",
+    "artist_had_hit"
+  ],
+  "typical": {
+    "loudness": -7.193,
+    "speechiness": 0.0492,
+    "instrumentalness": 7.61e-05,
+    "liveness": 0.133,
+    "valence": 0.454,
+    "tempo": 122.4695,
+    "key": 7,
+    "time_signature": 4,
+    "mode": 1,
+    "explicit": false
+  }
+}

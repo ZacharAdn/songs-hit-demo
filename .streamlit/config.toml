@@ -1,0 +1,7 @@
+[theme]
+base = "light"
+primaryColor = "#257de0"
+baseFontSize = 18
+
+[browser]
+gatherUsageStats = false

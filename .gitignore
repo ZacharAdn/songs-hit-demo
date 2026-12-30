@@ -1,0 +1,6 @@
+# Local Python environment
+venv_*/
+__pycache__/
+
+# Machine-local files
+.DS_Store
